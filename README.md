@@ -1,0 +1,2 @@
+# Face-Recognition-Attendance-System-with-InsightFace-Streamlit
+Built a production-ready face recognition attendance system using InsightFace for 512-d face embeddings and cosine similarity matching. Features real-time webcam detection, image upload support, SQLite database for attendance logs, Excel export, and a Streamlit web dashboard. Tech stack: Python, InsightFace, OpenCV, SQLite, Pandas, Streamlit.
