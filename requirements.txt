@@ -1,0 +1,9 @@
+insightface
+opencv-python
+numpy
+streamlit
+flask
+pandas
+openpyxl
+onnxruntime
+Pillow
